@@ -1,26 +1,35 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-11-27T21:47:32+00:00",
-  "upstream_fetched_at": "2026-11-27T21:43:23+00:00",
+  "fetched_at": "2026-11-28T20:42:56+00:00",
+  "upstream_fetched_at": "2026-11-28T20:03:58+00:00",
   "upstream_stale": true,
   "games": {
-    "NE@LAC": {
-      "away": "NE",
-      "home": "LAC",
-      "line_move_pp": -7.41,
-      "mover_team": "LAC",
-      "open_odds": "-117",
-      "curr_odds": "+115",
-      "starts_at": "2026-11-29T21:05:00.000Z"
-    },
     "SEA@SF": {
       "away": "SEA",
       "home": "SF",
-      "line_move_pp": -5.05,
+      "line_move_pp": -13.9,
       "mover_team": "SF",
       "open_odds": "-177",
-      "curr_odds": "-143",
+      "curr_odds": "+100",
       "starts_at": "2026-11-29T21:25:00.000Z"
+    },
+    "NE@LAC": {
+      "away": "NE",
+      "home": "LAC",
+      "line_move_pp": -10.44,
+      "mover_team": "LAC",
+      "open_odds": "-117",
+      "curr_odds": "+130",
+      "starts_at": "2026-11-29T21:05:00.000Z"
+    },
+    "NYG@IND": {
+      "away": "NYG",
+      "home": "IND",
+      "line_move_pp": 3.85,
+      "mover_team": "IND",
+      "open_odds": "+252",
+      "curr_odds": "+210",
+      "starts_at": "2026-11-29T18:00:00.000Z"
     },
     "NYJ@MIA": {
       "away": "NYJ",
@@ -31,31 +40,22 @@
       "curr_odds": "+200",
       "starts_at": "2026-11-29T18:00:00.000Z"
     },
-    "NYG@IND": {
-      "away": "NYG",
-      "home": "IND",
-      "line_move_pp": 2.84,
-      "mover_team": "IND",
-      "open_odds": "+252",
-      "curr_odds": "+220",
-      "starts_at": "2026-11-29T18:00:00.000Z"
-    },
     "WAS@ARI": {
       "away": "WAS",
       "home": "ARI",
-      "line_move_pp": 1.71,
+      "line_move_pp": 2.46,
       "mover_team": "ARI",
       "open_odds": "+295",
-      "curr_odds": "+270",
+      "curr_odds": "+260",
       "starts_at": "2026-11-29T21:25:00.000Z"
     },
     "CAR@TB": {
       "away": "CAR",
       "home": "TB",
-      "line_move_pp": 1.2,
+      "line_move_pp": 1.63,
       "mover_team": "TB",
       "open_odds": "-154",
-      "curr_odds": "-162",
+      "curr_odds": "-165",
       "starts_at": "2026-12-01T01:15:00.000Z"
     }
   },
