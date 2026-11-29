@@ -1,62 +1,53 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-11-28T20:42:56+00:00",
-  "upstream_fetched_at": "2026-11-28T20:03:58+00:00",
+  "fetched_at": "2026-11-29T21:07:20+00:00",
+  "upstream_fetched_at": "2026-11-29T21:04:28+00:00",
   "upstream_stale": true,
   "games": {
-    "SEA@SF": {
-      "away": "SEA",
-      "home": "SF",
-      "line_move_pp": -13.9,
-      "mover_team": "SF",
-      "open_odds": "-177",
-      "curr_odds": "+100",
-      "starts_at": "2026-11-29T21:25:00.000Z"
-    },
     "NE@LAC": {
       "away": "NE",
       "home": "LAC",
-      "line_move_pp": -10.44,
+      "line_move_pp": -13.92,
       "mover_team": "LAC",
       "open_odds": "-117",
-      "curr_odds": "+130",
+      "curr_odds": "+150",
       "starts_at": "2026-11-29T21:05:00.000Z"
     },
-    "NYG@IND": {
-      "away": "NYG",
-      "home": "IND",
-      "line_move_pp": 3.85,
-      "mover_team": "IND",
-      "open_odds": "+252",
-      "curr_odds": "+210",
-      "starts_at": "2026-11-29T18:00:00.000Z"
-    },
-    "NYJ@MIA": {
-      "away": "NYJ",
-      "home": "MIA",
-      "line_move_pp": -3.7,
-      "mover_team": "MIA",
-      "open_odds": "+170",
-      "curr_odds": "+200",
-      "starts_at": "2026-11-29T18:00:00.000Z"
+    "SEA@SF": {
+      "away": "SEA",
+      "home": "SF",
+      "line_move_pp": -13.16,
+      "mover_team": "SF",
+      "open_odds": "-177",
+      "curr_odds": "-103",
+      "starts_at": "2026-11-29T21:25:00.000Z"
     },
     "WAS@ARI": {
       "away": "WAS",
       "home": "ARI",
-      "line_move_pp": 2.46,
+      "line_move_pp": 3.25,
       "mover_team": "ARI",
       "open_odds": "+295",
-      "curr_odds": "+260",
+      "curr_odds": "+250",
       "starts_at": "2026-11-29T21:25:00.000Z"
     },
     "CAR@TB": {
       "away": "CAR",
       "home": "TB",
-      "line_move_pp": 1.63,
+      "line_move_pp": 2.33,
       "mover_team": "TB",
       "open_odds": "-154",
-      "curr_odds": "-165",
+      "curr_odds": "-170",
       "starts_at": "2026-12-01T01:15:00.000Z"
+    },
+    "LV@CLE": {
+      "away": "LV",
+      "home": "CLE",
+      "line_move_pp": 2.01,
+      "mover_team": "CLE",
+      "open_odds": "-227",
+      "curr_odds": "-250",
+      "starts_at": "2026-11-30T01:20:00.000Z"
     }
   },
   "error": null
