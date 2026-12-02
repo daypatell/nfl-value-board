@@ -1,17 +1,44 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-12-01T03:29:49+00:00",
-  "upstream_fetched_at": "2026-12-01T01:13:23+00:00",
+  "fetched_at": "2026-12-02T11:31:42+00:00",
+  "upstream_fetched_at": "2026-12-02T11:03:25+00:00",
   "upstream_stale": true,
   "games": {
-    "CAR@TB": {
-      "away": "CAR",
-      "home": "TB",
-      "line_move_pp": 4.77,
-      "mover_team": "TB",
-      "open_odds": "-154",
-      "curr_odds": "-189",
-      "starts_at": "2026-12-01T01:15:00.000Z"
+    "WAS@TEN": {
+      "away": "WAS",
+      "home": "TEN",
+      "line_move_pp": 2.53,
+      "mover_team": "TEN",
+      "open_odds": "+213",
+      "curr_odds": "+190",
+      "starts_at": "2026-12-06T18:00:00.000Z"
+    },
+    "HOU@PIT": {
+      "away": "HOU",
+      "home": "PIT",
+      "line_move_pp": 2.46,
+      "mover_team": "PIT",
+      "open_odds": "+127",
+      "curr_odds": "+115",
+      "starts_at": "2026-12-07T01:20:00.000Z"
+    },
+    "CIN@CLE": {
+      "away": "CIN",
+      "home": "CLE",
+      "line_move_pp": 2.26,
+      "mover_team": "CLE",
+      "open_odds": "+280",
+      "curr_odds": "+250",
+      "starts_at": "2026-12-06T18:00:00.000Z"
+    },
+    "MIA@DEN": {
+      "away": "MIA",
+      "home": "DEN",
+      "line_move_pp": 1.24,
+      "mover_team": "DEN",
+      "open_odds": "-1429",
+      "curr_odds": "-1786",
+      "starts_at": "2026-12-06T21:05:00.000Z"
     }
   },
   "error": null
