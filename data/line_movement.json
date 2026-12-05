@@ -1,16 +1,16 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-12-04T21:19:58+00:00",
-  "upstream_fetched_at": "2026-12-04T21:08:27+00:00",
+  "fetched_at": "2026-12-05T21:05:28+00:00",
+  "upstream_fetched_at": "2026-12-05T21:04:18+00:00",
   "upstream_stale": true,
   "games": {
     "WAS@TEN": {
       "away": "WAS",
       "home": "TEN",
-      "line_move_pp": 5.09,
+      "line_move_pp": 4.95,
       "mover_team": "TEN",
       "open_odds": "+213",
-      "curr_odds": "+170",
+      "curr_odds": "+171",
       "starts_at": "2026-12-06T18:00:00.000Z"
     },
     "DET@ATL": {
@@ -22,49 +22,49 @@
       "curr_odds": "+250",
       "starts_at": "2026-12-06T18:00:00.000Z"
     },
-    "JAX@CHI": {
-      "away": "JAX",
-      "home": "CHI",
-      "line_move_pp": -3.35,
-      "mover_team": "CHI",
-      "open_odds": "-192",
-      "curr_odds": "-166",
-      "starts_at": "2026-12-06T18:00:00.000Z"
-    },
-    "HOU@PIT": {
-      "away": "HOU",
-      "home": "PIT",
-      "line_move_pp": 3.12,
-      "mover_team": "PIT",
-      "open_odds": "+127",
-      "curr_odds": "+112",
-      "starts_at": "2026-12-07T01:20:00.000Z"
-    },
-    "GB@NO": {
-      "away": "GB",
-      "home": "NO",
-      "line_move_pp": 2.99,
-      "mover_team": "NO",
-      "open_odds": "+260",
-      "curr_odds": "+225",
+    "SF@NYG": {
+      "away": "SF",
+      "home": "NYG",
+      "line_move_pp": -3.85,
+      "mover_team": "NYG",
+      "open_odds": "+220",
+      "curr_odds": "+265",
       "starts_at": "2026-12-06T18:00:00.000Z"
     },
     "LAC@TB": {
       "away": "LAC",
       "home": "TB",
-      "line_move_pp": -2.78,
+      "line_move_pp": -3.68,
       "mover_team": "TB",
       "open_odds": "-350",
-      "curr_odds": "-300",
+      "curr_odds": "-286",
       "starts_at": "2026-12-06T18:00:00.000Z"
     },
-    "SF@NYG": {
-      "away": "SF",
-      "home": "NYG",
-      "line_move_pp": -2.68,
-      "mover_team": "NYG",
-      "open_odds": "+220",
-      "curr_odds": "+250",
+    "HOU@PIT": {
+      "away": "HOU",
+      "home": "PIT",
+      "line_move_pp": 3.57,
+      "mover_team": "PIT",
+      "open_odds": "+127",
+      "curr_odds": "+110",
+      "starts_at": "2026-12-07T01:20:00.000Z"
+    },
+    "GB@NO": {
+      "away": "GB",
+      "home": "NO",
+      "line_move_pp": 2.9,
+      "mover_team": "NO",
+      "open_odds": "+260",
+      "curr_odds": "+226",
+      "starts_at": "2026-12-06T18:00:00.000Z"
+    },
+    "JAX@CHI": {
+      "away": "JAX",
+      "home": "CHI",
+      "line_move_pp": -2.79,
+      "mover_team": "CHI",
+      "open_odds": "-192",
+      "curr_odds": "-170",
       "starts_at": "2026-12-06T18:00:00.000Z"
     },
     "CAR@MIN": {
@@ -79,20 +79,20 @@
     "MIA@DEN": {
       "away": "MIA",
       "home": "DEN",
-      "line_move_pp": 1.28,
+      "line_move_pp": 1.78,
       "mover_team": "DEN",
       "open_odds": "-1429",
-      "curr_odds": "-1800",
+      "curr_odds": "-2000",
       "starts_at": "2026-12-06T21:05:00.000Z"
     },
-    "DAL@SEA": {
-      "away": "DAL",
-      "home": "SEA",
-      "line_move_pp": -1.0,
-      "mover_team": "SEA",
-      "open_odds": "-320",
-      "curr_odds": "-303",
-      "starts_at": "2026-12-08T01:15:00.000Z"
+    "PHI@ARI": {
+      "away": "PHI",
+      "home": "ARI",
+      "line_move_pp": 1.56,
+      "mover_team": "ARI",
+      "open_odds": "+183",
+      "curr_odds": "+171",
+      "starts_at": "2026-12-06T21:05:00.000Z"
     }
   },
   "error": null
