@@ -1,43 +1,52 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-12-08T23:53:19+00:00",
-  "upstream_fetched_at": "2026-12-08T23:19:30+00:00",
+  "fetched_at": "2026-12-10T03:54:02+00:00",
+  "upstream_fetched_at": "2026-12-10T03:08:21+00:00",
   "upstream_stale": true,
   "games": {
+    "ATL@CLE": {
+      "away": "ATL",
+      "home": "CLE",
+      "line_move_pp": -4.95,
+      "mover_team": "CLE",
+      "open_odds": "-225",
+      "curr_odds": "-180",
+      "starts_at": "2026-12-13T18:00:00.000Z"
+    },
     "LAC@LV": {
       "away": "LAC",
       "home": "LV",
-      "line_move_pp": -3.0,
+      "line_move_pp": -4.54,
       "mover_team": "LV",
       "open_odds": "-182",
-      "curr_odds": "-160",
+      "curr_odds": "-150",
       "starts_at": "2026-12-13T21:05:00.000Z"
-    },
-    "DEN@NYJ": {
-      "away": "DEN",
-      "home": "NYJ",
-      "line_move_pp": 2.29,
-      "mover_team": "NYJ",
-      "open_odds": "+135",
-      "curr_odds": "+123",
-      "starts_at": "2026-12-13T18:00:00.000Z"
     },
     "IND@PHI": {
       "away": "IND",
       "home": "PHI",
-      "line_move_pp": -1.49,
+      "line_move_pp": -3.79,
       "mover_team": "PHI",
       "open_odds": "-164",
-      "curr_odds": "-154",
+      "curr_odds": "-140",
       "starts_at": "2026-12-13T18:00:00.000Z"
     },
-    "TEN@DET": {
-      "away": "TEN",
-      "home": "DET",
-      "line_move_pp": -1.13,
-      "mover_team": "DET",
-      "open_odds": "-475",
-      "curr_odds": "-440",
+    "HOU@WAS": {
+      "away": "HOU",
+      "home": "WAS",
+      "line_move_pp": -2.45,
+      "mover_team": "WAS",
+      "open_odds": "+124",
+      "curr_odds": "+137",
+      "starts_at": "2026-12-13T18:00:00.000Z"
+    },
+    "CHI@MIA": {
+      "away": "CHI",
+      "home": "MIA",
+      "line_move_pp": 1.24,
+      "mover_team": "MIA",
+      "open_odds": "+1041",
+      "curr_odds": "+900",
       "starts_at": "2026-12-13T18:00:00.000Z"
     }
   },
