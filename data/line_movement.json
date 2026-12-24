@@ -1,25 +1,52 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-12-23T19:26:18+00:00",
-  "upstream_fetched_at": "2026-12-23T19:03:46+00:00",
+  "fetched_at": "2026-12-24T19:21:37+00:00",
+  "upstream_fetched_at": "2026-12-24T19:18:37+00:00",
   "upstream_stale": true,
   "games": {
+    "NE@NYJ": {
+      "away": "NE",
+      "home": "NYJ",
+      "line_move_pp": 3.32,
+      "mover_team": "NYJ",
+      "open_odds": "-130",
+      "curr_odds": "-149",
+      "starts_at": "2026-12-27T18:00:00.000Z"
+    },
+    "HOU@PHI": {
+      "away": "HOU",
+      "home": "PHI",
+      "line_move_pp": 2.82,
+      "mover_team": "PHI",
+      "open_odds": "+276",
+      "curr_odds": "+240",
+      "starts_at": "2026-12-25T01:15:00.000Z"
+    },
     "CLE@BAL": {
       "away": "CLE",
       "home": "BAL",
-      "line_move_pp": 2.42,
+      "line_move_pp": 2.28,
       "mover_team": "BAL",
       "open_odds": "-149",
-      "curr_odds": "-165",
+      "curr_odds": "-164",
       "starts_at": "2026-12-27T18:00:00.000Z"
+    },
+    "CIN@IND": {
+      "away": "CIN",
+      "home": "IND",
+      "line_move_pp": -2.03,
+      "mover_team": "IND",
+      "open_odds": "+270",
+      "curr_odds": "+300",
+      "starts_at": "2026-12-26T21:30:00.000Z"
     },
     "GB@CHI": {
       "away": "GB",
       "home": "CHI",
-      "line_move_pp": -2.25,
+      "line_move_pp": -1.75,
       "mover_team": "CHI",
       "open_odds": "-200",
-      "curr_odds": "-181",
+      "curr_odds": "-185",
       "starts_at": "2026-12-25T18:00:00.000Z"
     },
     "SF@KC": {
