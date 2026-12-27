@@ -1,62 +1,26 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-12-26T17:54:37+00:00",
-  "upstream_fetched_at": "2026-12-26T17:48:59+00:00",
-  "upstream_stale": true,
+  "fetched_at": "2026-12-27T18:19:44+00:00",
+  "upstream_fetched_at": "2026-12-27T18:18:49+00:00",
+  "upstream_stale": false,
   "games": {
-    "CIN@IND": {
-      "away": "CIN",
-      "home": "IND",
-      "line_move_pp": -5.1,
-      "mover_team": "IND",
-      "open_odds": "+270",
-      "curr_odds": "+356",
-      "starts_at": "2026-12-26T21:30:00.000Z"
-    },
-    "CLE@BAL": {
-      "away": "CLE",
-      "home": "BAL",
-      "line_move_pp": 2.71,
-      "mover_team": "BAL",
-      "open_odds": "-149",
-      "curr_odds": "-167",
-      "starts_at": "2026-12-27T18:00:00.000Z"
-    },
-    "NE@NYJ": {
-      "away": "NE",
-      "home": "NYJ",
-      "line_move_pp": 2.66,
-      "mover_team": "NYJ",
-      "open_odds": "-130",
-      "curr_odds": "-145",
-      "starts_at": "2026-12-27T18:00:00.000Z"
-    },
-    "TB@ATL": {
-      "away": "TB",
-      "home": "ATL",
-      "line_move_pp": -1.74,
-      "mover_team": "ATL",
-      "open_odds": "+135",
-      "curr_odds": "+145",
-      "starts_at": "2026-12-27T18:00:00.000Z"
-    },
     "SF@KC": {
       "away": "SF",
       "home": "KC",
-      "line_move_pp": 1.44,
+      "line_move_pp": 2.19,
       "mover_team": "KC",
       "open_odds": "+140",
-      "curr_odds": "+132",
+      "curr_odds": "+128",
       "starts_at": "2026-12-27T21:25:00.000Z"
     },
-    "TEN@LV": {
-      "away": "TEN",
-      "home": "LV",
-      "line_move_pp": 1.39,
-      "mover_team": "LV",
-      "open_odds": "-150",
-      "curr_odds": "-159",
-      "starts_at": "2026-12-27T21:05:00.000Z"
+    "JAX@DAL": {
+      "away": "JAX",
+      "home": "DAL",
+      "line_move_pp": 2.18,
+      "mover_team": "DAL",
+      "open_odds": "+170",
+      "curr_odds": "+155",
+      "starts_at": "2026-12-28T01:20:00.000Z"
     }
   },
   "error": null
