@@ -1,26 +1,17 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-12-27T18:19:44+00:00",
-  "upstream_fetched_at": "2026-12-27T18:18:49+00:00",
-  "upstream_stale": false,
+  "fetched_at": "2026-12-28T23:10:32+00:00",
+  "upstream_fetched_at": "2026-12-28T23:08:56+00:00",
+  "upstream_stale": true,
   "games": {
-    "SF@KC": {
-      "away": "SF",
-      "home": "KC",
-      "line_move_pp": 2.19,
-      "mover_team": "KC",
-      "open_odds": "+140",
-      "curr_odds": "+128",
-      "starts_at": "2026-12-27T21:25:00.000Z"
-    },
-    "JAX@DAL": {
-      "away": "JAX",
-      "home": "DAL",
-      "line_move_pp": 2.18,
-      "mover_team": "DAL",
-      "open_odds": "+170",
-      "curr_odds": "+155",
-      "starts_at": "2026-12-28T01:20:00.000Z"
+    "NYG@DET": {
+      "away": "NYG",
+      "home": "DET",
+      "line_move_pp": 3.22,
+      "mover_team": "DET",
+      "open_odds": "-280",
+      "curr_odds": "-333",
+      "starts_at": "2026-12-29T01:15:00.000Z"
     }
   },
   "error": null
