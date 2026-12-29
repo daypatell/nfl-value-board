@@ -1,17 +1,35 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-12-28T23:10:32+00:00",
-  "upstream_fetched_at": "2026-12-28T23:08:56+00:00",
+  "fetched_at": "2026-12-29T20:36:02+00:00",
+  "upstream_fetched_at": "2026-12-29T19:04:25+00:00",
   "upstream_stale": true,
   "games": {
-    "NYG@DET": {
+    "NYG@DAL": {
       "away": "NYG",
-      "home": "DET",
-      "line_move_pp": 3.22,
-      "mover_team": "DET",
-      "open_odds": "-280",
-      "curr_odds": "-333",
-      "starts_at": "2026-12-29T01:15:00.000Z"
+      "home": "DAL",
+      "line_move_pp": 2.79,
+      "mover_team": "DAL",
+      "open_odds": "-164",
+      "curr_odds": "-185",
+      "starts_at": "2027-01-03T18:00:00.000Z"
+    },
+    "WAS@JAX": {
+      "away": "WAS",
+      "home": "JAX",
+      "line_move_pp": -1.74,
+      "mover_team": "JAX",
+      "open_odds": "-330",
+      "curr_odds": "-300",
+      "starts_at": "2027-01-02T21:30:00.000Z"
+    },
+    "KC@LAC": {
+      "away": "KC",
+      "home": "LAC",
+      "line_move_pp": -1.67,
+      "mover_team": "LAC",
+      "open_odds": "+275",
+      "curr_odds": "+300",
+      "starts_at": "2027-01-03T01:00:00.000Z"
     }
   },
   "error": null
