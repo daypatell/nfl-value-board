@@ -1,35 +1,89 @@
 {
   "source": "https://cleatz.com/wp-json/nfl-odds-movers/v1/movers",
-  "fetched_at": "2026-12-29T20:36:02+00:00",
-  "upstream_fetched_at": "2026-12-29T19:04:25+00:00",
+  "fetched_at": "2026-12-30T23:24:40+00:00",
+  "upstream_fetched_at": "2026-12-30T23:19:19+00:00",
   "upstream_stale": true,
   "games": {
-    "NYG@DAL": {
-      "away": "NYG",
-      "home": "DAL",
-      "line_move_pp": 2.79,
-      "mover_team": "DAL",
-      "open_odds": "-164",
-      "curr_odds": "-185",
+    "BAL@CIN": {
+      "away": "BAL",
+      "home": "CIN",
+      "line_move_pp": 4.83,
+      "mover_team": "CIN",
+      "open_odds": "-437",
+      "curr_odds": "-625",
+      "starts_at": "2027-01-01T01:15:00.000Z"
+    },
+    "DET@CHI": {
+      "away": "DET",
+      "home": "CHI",
+      "line_move_pp": 2.97,
+      "mover_team": "CHI",
+      "open_odds": "-217",
+      "curr_odds": "-250",
+      "starts_at": "2027-01-03T21:25:00.000Z"
+    },
+    "NO@ATL": {
+      "away": "NO",
+      "home": "ATL",
+      "line_move_pp": 2.9,
+      "mover_team": "ATL",
+      "open_odds": "+135",
+      "curr_odds": "+120",
+      "starts_at": "2027-01-03T18:00:00.000Z"
+    },
+    "IND@CLE": {
+      "away": "IND",
+      "home": "CLE",
+      "line_move_pp": 2.82,
+      "mover_team": "CLE",
+      "open_odds": "-235",
+      "curr_odds": "-270",
+      "starts_at": "2027-01-03T18:00:00.000Z"
+    },
+    "DEN@NE": {
+      "away": "DEN",
+      "home": "NE",
+      "line_move_pp": 2.43,
+      "mover_team": "NE",
+      "open_odds": "+138",
+      "curr_odds": "+125",
+      "starts_at": "2027-01-04T01:20:00.000Z"
+    },
+    "KC@LAC": {
+      "away": "KC",
+      "home": "LAC",
+      "line_move_pp": -2.28,
+      "mover_team": "LAC",
+      "open_odds": "+275",
+      "curr_odds": "+310",
+      "starts_at": "2027-01-03T01:00:00.000Z"
+    },
+    "PIT@TEN": {
+      "away": "PIT",
+      "home": "TEN",
+      "line_move_pp": -2.27,
+      "mover_team": "TEN",
+      "open_odds": "+105",
+      "curr_odds": "+115",
       "starts_at": "2027-01-03T18:00:00.000Z"
     },
     "WAS@JAX": {
       "away": "WAS",
       "home": "JAX",
-      "line_move_pp": -1.74,
+      "line_move_pp": -1.56,
       "mover_team": "JAX",
       "open_odds": "-330",
-      "curr_odds": "-300",
+      "curr_odds": "-303",
       "starts_at": "2027-01-02T21:30:00.000Z"
     },
-    "KC@LAC": {
-      "away": "KC",
-      "home": "LAC",
-      "line_move_pp": -1.67,
-      "mover_team": "LAC",
-      "open_odds": "+275",
-      "curr_odds": "+300",
-      "starts_at": "2027-01-03T01:00:00.000Z"
+    "SEA@CAR": {
+      "away": "SEA",
+      "home": "CAR",
+      "line_move_pp": -1.54,
+      "mover_team": "CAR",
+      "open_odds": "+150",
+      "curr_odds": "+160",
+      "starts_at": "2027-01-03T18:00:00.000Z"
     }
   },
   "error": null
